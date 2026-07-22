@@ -1,0 +1,217 @@
+--- dsdt.dsl
++++ dsdt.dsl
+@@ -18,7 +18,7 @@
+  *     Compiler ID      "ACPI"
+  *     Compiler Version 0x00040000 (262144)
+  */
+-DefinitionBlock ("", "DSDT", 2, "HONOR", "MTL", 0x00000002)
++DefinitionBlock ("", "DSDT", 2, "HONOR", "MTL", 0x00000003)
+ {
+     /*
+      * iASL Warning: There were 51 external control methods found during
+@@ -93,7 +93,6 @@
+     External (_SB_.PC00.CNVW.CRFI, UnknownObj)
+     External (_SB_.PC00.CNVW.DPRS, UnknownObj)
+     External (_SB_.PC00.CNVW.DRIE, UnknownObj)
+-    External (_SB_.PC00.CNVW.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.CNVW.FLRC, UnknownObj)
+     External (_SB_.PC00.CNVW.PRRS, UnknownObj)
+     External (_SB_.PC00.CNVW.RSTT, UnknownObj)
+@@ -202,7 +201,6 @@
+     External (_SB_.PC00.RP01.PXSX.CRFI, UnknownObj)
+     External (_SB_.PC00.RP01.PXSX.DPRS, UnknownObj)
+     External (_SB_.PC00.RP01.PXSX.DRIE, UnknownObj)
+-    External (_SB_.PC00.RP01.PXSX.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.RP01.PXSX.FDEL, IntObj)
+     External (_SB_.PC00.RP01.PXSX.FLRC, UnknownObj)
+     External (_SB_.PC00.RP01.PXSX.ISGX, MethodObj)    // 0 Arguments
+@@ -243,7 +241,6 @@
+     External (_SB_.PC00.RP02.PXSX.CRFI, UnknownObj)
+     External (_SB_.PC00.RP02.PXSX.DPRS, UnknownObj)
+     External (_SB_.PC00.RP02.PXSX.DRIE, UnknownObj)
+-    External (_SB_.PC00.RP02.PXSX.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.RP02.PXSX.FDEL, IntObj)
+     External (_SB_.PC00.RP02.PXSX.FLRC, UnknownObj)
+     External (_SB_.PC00.RP02.PXSX.ISGX, MethodObj)    // 0 Arguments
+@@ -284,7 +281,6 @@
+     External (_SB_.PC00.RP03.PXSX.CRFI, UnknownObj)
+     External (_SB_.PC00.RP03.PXSX.DPRS, UnknownObj)
+     External (_SB_.PC00.RP03.PXSX.DRIE, UnknownObj)
+-    External (_SB_.PC00.RP03.PXSX.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.RP03.PXSX.FDEL, IntObj)
+     External (_SB_.PC00.RP03.PXSX.FLRC, UnknownObj)
+     External (_SB_.PC00.RP03.PXSX.ISGX, MethodObj)    // 0 Arguments
+@@ -325,7 +321,6 @@
+     External (_SB_.PC00.RP04.PXSX.CRFI, UnknownObj)
+     External (_SB_.PC00.RP04.PXSX.DPRS, UnknownObj)
+     External (_SB_.PC00.RP04.PXSX.DRIE, UnknownObj)
+-    External (_SB_.PC00.RP04.PXSX.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.RP04.PXSX.FDEL, IntObj)
+     External (_SB_.PC00.RP04.PXSX.FLRC, UnknownObj)
+     External (_SB_.PC00.RP04.PXSX.ISGX, MethodObj)    // 0 Arguments
+@@ -367,7 +362,6 @@
+     External (_SB_.PC00.RP05.PXSX.CRFI, UnknownObj)
+     External (_SB_.PC00.RP05.PXSX.DPRS, UnknownObj)
+     External (_SB_.PC00.RP05.PXSX.DRIE, UnknownObj)
+-    External (_SB_.PC00.RP05.PXSX.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.RP05.PXSX.FDEL, IntObj)
+     External (_SB_.PC00.RP05.PXSX.FLRC, UnknownObj)
+     External (_SB_.PC00.RP05.PXSX.ISGX, MethodObj)    // 0 Arguments
+@@ -408,7 +402,6 @@
+     External (_SB_.PC00.RP06.PXSX.CRFI, UnknownObj)
+     External (_SB_.PC00.RP06.PXSX.DPRS, UnknownObj)
+     External (_SB_.PC00.RP06.PXSX.DRIE, UnknownObj)
+-    External (_SB_.PC00.RP06.PXSX.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.RP06.PXSX.FDEL, IntObj)
+     External (_SB_.PC00.RP06.PXSX.FLRC, UnknownObj)
+     External (_SB_.PC00.RP06.PXSX.ISGX, MethodObj)    // 0 Arguments
+@@ -449,7 +442,6 @@
+     External (_SB_.PC00.RP07.PXSX.CRFI, UnknownObj)
+     External (_SB_.PC00.RP07.PXSX.DPRS, UnknownObj)
+     External (_SB_.PC00.RP07.PXSX.DRIE, UnknownObj)
+-    External (_SB_.PC00.RP07.PXSX.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.RP07.PXSX.FDEL, IntObj)
+     External (_SB_.PC00.RP07.PXSX.FLRC, UnknownObj)
+     External (_SB_.PC00.RP07.PXSX.ISGX, MethodObj)    // 0 Arguments
+@@ -496,7 +488,6 @@
+     External (_SB_.PC00.RP08.PXSX.CRFI, UnknownObj)
+     External (_SB_.PC00.RP08.PXSX.DPRS, UnknownObj)
+     External (_SB_.PC00.RP08.PXSX.DRIE, UnknownObj)
+-    External (_SB_.PC00.RP08.PXSX.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.RP08.PXSX.FDEL, IntObj)
+     External (_SB_.PC00.RP08.PXSX.FLRC, UnknownObj)
+     External (_SB_.PC00.RP08.PXSX.ISGX, MethodObj)    // 0 Arguments
+@@ -538,7 +529,6 @@
+     External (_SB_.PC00.RP09.PXSX.CRFI, UnknownObj)
+     External (_SB_.PC00.RP09.PXSX.DPRS, UnknownObj)
+     External (_SB_.PC00.RP09.PXSX.DRIE, UnknownObj)
+-    External (_SB_.PC00.RP09.PXSX.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.RP09.PXSX.FDEL, IntObj)
+     External (_SB_.PC00.RP09.PXSX.FLRC, UnknownObj)
+     External (_SB_.PC00.RP09.PXSX.ISGX, MethodObj)    // 0 Arguments
+@@ -581,7 +571,6 @@
+     External (_SB_.PC00.RP10.PXSX.CRFI, UnknownObj)
+     External (_SB_.PC00.RP10.PXSX.DPRS, UnknownObj)
+     External (_SB_.PC00.RP10.PXSX.DRIE, UnknownObj)
+-    External (_SB_.PC00.RP10.PXSX.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.RP10.PXSX.FDEL, IntObj)
+     External (_SB_.PC00.RP10.PXSX.FLRC, UnknownObj)
+     External (_SB_.PC00.RP10.PXSX.ISGX, MethodObj)    // 0 Arguments
+@@ -624,7 +613,6 @@
+     External (_SB_.PC00.RP11.PXSX.CRFI, UnknownObj)
+     External (_SB_.PC00.RP11.PXSX.DPRS, UnknownObj)
+     External (_SB_.PC00.RP11.PXSX.DRIE, UnknownObj)
+-    External (_SB_.PC00.RP11.PXSX.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.RP11.PXSX.FDEL, IntObj)
+     External (_SB_.PC00.RP11.PXSX.FLRC, UnknownObj)
+     External (_SB_.PC00.RP11.PXSX.ISGX, MethodObj)    // 0 Arguments
+@@ -707,7 +695,6 @@
+     External (_SB_.PC00.RP12.PXSX.DPRS, UnknownObj)
+     External (_SB_.PC00.RP12.PXSX.DRIE, UnknownObj)
+     External (_SB_.PC00.RP12.PXSX.EDMX, UnknownObj)
+-    External (_SB_.PC00.RP12.PXSX.EFUN.CRFI, UnknownObj)
+     External (_SB_.PC00.RP12.PXSX.FDEL, IntObj)
+     External (_SB_.PC00.RP12.PXSX.FLRC, UnknownObj)
+     External (_SB_.PC00.RP12.PXSX.ISGX, MethodObj)    // 0 Arguments
+@@ -1004,8 +991,6 @@
+     External (_SB_.PC00.VMD0.VLOF, MethodObj)    // 2 Arguments
+     External (_SB_.PC00.VMD0.VLON, MethodObj)    // 2 Arguments
+     External (_SB_.PC00.VMD0.VMS0, UnknownObj)
+-    External (_SB_.PC00.XHCI._PS0.PS0X, MethodObj)    // 0 Arguments
+-    External (_SB_.PC00.XHCI._PS3.PS3X, MethodObj)    // 0 Arguments
+     External (_SB_.PC00.XHCI.DUAM, MethodObj)    // 0 Arguments
+     External (_SB_.PC00.XHCI.RHUB.HS03.VTCM, IntObj)
+     External (_SB_.PC00.XHCI.RHUB.HS05.VTCM, IntObj)
+@@ -1332,8 +1317,6 @@
+     External (_SB_.PC02.THC1.CINI, MethodObj)    // 2 Arguments
+     External (_SB_.PC02.VMDE, UnknownObj)
+     External (_SB_.PC02.VMPP, UnknownObj)
+-    External (_SB_.PC02.XHCI._PS0.PS0X, MethodObj)    // 0 Arguments
+-    External (_SB_.PC02.XHCI._PS3.PS3X, MethodObj)    // 0 Arguments
+     External (_SB_.PC02.XHCI.RHUB.HS03.VTCM, IntObj)
+     External (_SB_.PC02.XHCI.RHUB.HS05.VTCM, IntObj)
+     External (_SB_.PC02.XHCI.RHUB.INIR, MethodObj)    // 0 Arguments
+@@ -12161,7 +12144,6 @@
+ 
+                     If (CondRefOf (PS0X))
+                     {
+-                        PS0X ()
+                     }
+                 }
+ 
+@@ -12176,7 +12158,6 @@
+ 
+                     If (CondRefOf (PS3X))
+                     {
+-                        PS3X ()
+                     }
+                 }
+ 
+@@ -18026,7 +18007,6 @@
+ 
+                     If (CondRefOf (PS0X))
+                     {
+-                        PS0X ()
+                     }
+                 }
+ 
+@@ -18041,7 +18021,6 @@
+ 
+                     If (CondRefOf (PS3X))
+                     {
+-                        PS3X ()
+                     }
+                 }
+ 
+@@ -85273,46 +85252,6 @@
+                 }
+             }
+ 
+-            Device (NFC0)
+-            {
+-                Name (_ADR, Zero)  // _ADR: Address
+-                Name (_HID, "NTAG0001")  // _HID: Hardware ID
+-                Name (SBFU, Buffer (0x23)
+-                {
+-                    /* 0000 */  0x8E, 0x1E, 0x00, 0x02, 0x00, 0x01, 0x02, 0x00,  // ........
+-                    /* 0008 */  0x00, 0x01, 0x06, 0x00, 0x80, 0x1A, 0x06, 0x00,  // ........
+-                    /* 0010 */  0x57, 0x00, 0x5C, 0x5F, 0x53, 0x42, 0x2E, 0x50,  // W.\_SB.P
+-                    /* 0018 */  0x43, 0x30, 0x30, 0x2E, 0x49, 0x32, 0x43, 0x31,  // C00.I2C1
+-                    /* 0020 */  0x00, 0x79, 0x00                                 // .y.
+-                })
+-                Name (SBGF, Buffer (0x25)
+-                {
+-                    /* 0000 */  0x8C, 0x20, 0x00, 0x01, 0x00, 0x01, 0x00, 0x01,  // . ......
+-                    /* 0008 */  0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x17, 0x00,  // ........
+-                    /* 0010 */  0x00, 0x19, 0x00, 0x23, 0x00, 0x00, 0x00, 0x00,  // ...#....
+-                    /* 0018 */  0x00, 0x5C, 0x5F, 0x53, 0x42, 0x2E, 0x47, 0x50,  // .\_SB.GP
+-                    /* 0020 */  0x49, 0x30, 0x00, 0x79, 0x00                     // I0.y.
+-                })
+-                CreateWordField (SBGF, 0x17, INT1)
+-                INT1 = GNUM (0x0014080A)
+-                Method (_STA, 0, NotSerialized)  // _STA: Status
+-                {
+-                    If (((TPDT == One) || (TPDT == 0x02)))
+-                    {
+-                        Return (0x0F)
+-                    }
+-                    Else
+-                    {
+-                        Return (Zero)
+-                    }
+-                }
+-
+-                Method (_CRS, 0, NotSerialized)  // _CRS: Current Resource Settings
+-                {
+-                    Return (ConcatenateResTemplate (SBFU, SBGF))
+-                }
+-            }
+-
+             Name (_DSD, Package (0x02)  // _DSD: Device-Specific Data
+             {
+                 ToUUID ("f87a6d23-2884-4fe4-a55f-633d9e339ce1") /* Unknown UUID */, 
+@@ -95530,4 +95469,3 @@
+         }
+     }
+ }
+-

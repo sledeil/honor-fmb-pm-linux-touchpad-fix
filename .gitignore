@@ -1,0 +1,8 @@
+candidate.*
+dsdt.native.dat
+dsdt.native.dsl
+dsdt.native.aml
+dsdt.native.hex
+acpi_override.cpio
+acpi-dump-work/
+
